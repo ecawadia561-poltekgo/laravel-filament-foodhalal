@@ -6,10 +6,11 @@
     "license": "MIT",
     "require": {
         "php": "^8.2",
-        "filament/filament": "~4.0",
+        "filament/filament": "^4.1",
         "laravel/framework": "^11.0",
         "laravel/tinker": "^2.9",
-        "resend/resend-laravel": "^0.22.0"
+        "resend/resend-laravel": "^0.22.0",
+        "rupadana/filament-api-service": "*"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
